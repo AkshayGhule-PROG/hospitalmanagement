@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediCore HMS | Hospital Management System</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── Navigation ──────────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">🏥</span>
+        <span class="logo-text">MediCore <span class="logo-accent">HMS</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#modules">Modules</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn btn-outline" onclick="document.getElementById('apiDemo').scrollIntoView({behavior:'smooth'})">API Demo</button>
+        <button class="btn btn-primary">Get Started</button>
+      </div>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Hero Section ────────────────────────────────────────────── -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-blob blob-3"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Currently in Active Development — v1.0
+      </div>
+      <h1 class="hero-title">
+        Modern Hospital Management<br />
+        <span class="text-gradient">Built for Healthcare Teams</span>
+      </h1>
+      <p class="hero-subtitle">
+        A comprehensive, end-to-end platform for managing patients, doctors, 
+        appointments, billing, and more — all in one place.
+      </p>
+      <div class="hero-cta">
+        <button class="btn btn-primary btn-lg" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">
+          Explore Features
+        </button>
+        <button class="btn btn-ghost btn-lg" onclick="document.getElementById('apiDemo').scrollIntoView({behavior:'smooth'})">
+          ▶ Live API Demo
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div class="h-stat"><span class="h-stat-num" id="livePatients">—</span><span class="h-stat-label">Patients</span></div>
+        <div class="h-stat-divider"></div>
+        <div class="h-stat"><span class="h-stat-num" id="liveDoctors">—</span><span class="h-stat-label">Doctors</span></div>
+        <div class="h-stat-divider"></div>
+        <div class="h-stat"><span class="h-stat-num" id="liveAppts">—</span><span class="h-stat-label">Appts Today</span></div>
+        <div class="h-stat-divider"></div>
+        <div class="h-stat"><span class="h-stat-num" id="liveICU">—</span><span class="h-stat-label">ICU Occupied</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ── Features Section ────────────────────────────────────────── -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-chip">Features</span>
+        <h2 class="section-title">Everything you need to run a hospital</h2>
+        <p class="section-sub">Designed for efficiency, built for scale.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#e0f2fe;">🧑‍⚕️</div>
+          <h3>Patient Management</h3>
+          <p>Admit, track, and manage patient records, ward assignments, and medical history in real time.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#dcfce7;">👨‍⚕️</div>
+          <h3>Doctor Directory</h3>
+          <p>Manage doctor profiles, specializations, OPD schedules, and availability across departments.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#fef9c3;">📅</div>
+          <h3>Appointment Booking</h3>
+          <p>Book, reschedule, or cancel appointments. Integrated calendar view for front desk staff.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#fce7f3;">🏨</div>
+          <h3>Ward & Bed Management</h3>
+          <p>Real-time bed availability dashboard with ICU, general, and emergency ward tracking.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#ede9fe;">💊</div>
+          <h3>Pharmacy Integration</h3>
+          <p>Track prescriptions, medicine stock, and automate billing via pharmacy module.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#ffedd5;">📊</div>
+          <h3>Analytics Dashboard</h3>
+          <p>Visual reports on patient flow, revenue, doctor performance, and occupancy trends.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Modules Section ─────────────────────────────────────────── -->
+  <section class="section bg-light" id="modules">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-chip">Modules</span>
+        <h2 class="section-title">Planned System Modules</h2>
+        <p class="section-sub">The full system is being built in phases.</p>
+      </div>
+      <div class="modules-list">
+        <div class="module-item">
+          <div class="module-status status-done">Done</div>
+          <div class="module-info">
+            <h4>Project Setup & API Foundation</h4>
+            <p>Express server, routing, health check, CORS, error handling</p>
+          </div>
+          <div class="module-progress"><div class="progress-bar" style="width:100%"></div></div>
+        </div>
+        <div class="module-item">
+          <div class="module-status status-progress">In Progress</div>
+          <div class="module-info">
+            <h4>Patient Management Module</h4>
+            <p>Admission, discharge, ward assignment, condition tracking</p>
+          </div>
+          <div class="module-progress"><div class="progress-bar" style="width:40%"></div></div>
+        </div>
+        <div class="module-item">
+          <div class="module-status status-progress">In Progress</div>
+          <div class="module-info">
+            <h4>Doctor & Appointment Module</h4>
+            <p>Profiles, OPD schedule, appointment booking & cancellation</p>
+          </div>
+          <div class="module-progress"><div class="progress-bar" style="width:30%"></div></div>
+        </div>
+        <div class="module-item">
+          <div class="module-status status-planned">Planned</div>
+          <div class="module-info">
+            <h4>Authentication & Role-Based Access</h4>
+            <p>Admin, Doctor, Nurse, Front Desk roles with JWT auth</p>
+          </div>
+          <div class="module-progress"><div class="progress-bar" style="width:0%"></div></div>
+        </div>
+        <div class="module-item">
+          <div class="module-status status-planned">Planned</div>
+          <div class="module-info">
+            <h4>Billing & Insurance Module</h4>
+            <p>Invoice generation, payment tracking, insurance claims</p>
+          </div>
+          <div class="module-progress"><div class="progress-bar" style="width:0%"></div></div>
+        </div>
+        <div class="module-item">
+          <div class="module-status status-planned">Planned</div>
+          <div class="module-info">
+            <h4>Analytics & Reporting Dashboard</h4>
+            <p>Charts, KPIs, exportable reports, occupancy heatmaps</p>
+          </div>
+          <div class="module-progress"><div class="progress-bar" style="width:0%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Live API Demo ───────────────────────────────────────────── -->
+  <section class="section" id="apiDemo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-chip">Live Demo</span>
+        <h2 class="section-title">Test the API</h2>
+        <p class="section-sub">Hit the backend right from here. Make sure the server is running on <code>localhost:5000</code>.</p>
+      </div>
+      <div class="api-tester">
+        <div class="api-endpoints">
+          <div class="endpoint-btn active" onclick="testEndpoint('/api/health', this)">Health Check</div>
+          <div class="endpoint-btn" onclick="testEndpoint('/api/dashboard/stats', this)">Dashboard Stats</div>
+          <div class="endpoint-btn" onclick="testEndpoint('/api/patients', this)">All Patients</div>
+          <div class="endpoint-btn" onclick="testEndpoint('/api/doctors', this)">All Doctors</div>
+          <div class="endpoint-btn" onclick="testEndpoint('/api/appointments', this)">Appointments</div>
+        </div>
+        <div class="api-output-wrapper">
+          <div class="api-output-header">
+            <span id="apiEndpointLabel">GET /api/health</span>
+            <span id="apiStatusBadge" class="status-badge">—</span>
+          </div>
+          <pre class="api-output" id="apiOutput">Click an endpoint button to test the API...</pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Stats Banner ────────────────────────────────────────────── -->
+  <section class="stats-banner" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number">6</div>
+          <div class="stat-label">Core Modules</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">12+</div>
+          <div class="stat-label">API Endpoints</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">4</div>
+          <div class="stat-label">User Roles</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">~10%</div>
+          <div class="stat-label">Project Complete</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Tech Stack ──────────────────────────────────────────────── -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-chip">Tech Stack</span>
+        <h2 class="section-title">Built With</h2>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-badge">Node.js</div>
+        <div class="tech-badge">Express.js</div>
+        <div class="tech-badge">JavaScript</div>
+        <div class="tech-badge">REST API</div>
+        <div class="tech-badge">HTML5 / CSS3</div>
+        <div class="tech-badge">React (Planned)</div>
+        <div class="tech-badge">MongoDB (Planned)</div>
+        <div class="tech-badge">JWT Auth (Planned)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ──────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span>🏥</span> MediCore HMS
+        </div>
+        <p class="footer-copy">© 2026 MediCore Hospital Management System. In active development.</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#features">Features</a>
+          <a href="#modules">Modules</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
